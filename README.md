@@ -3,5 +3,7 @@
 </p>
 
 <p align=center>
-  )(ii!! i'm pearl or feferi! i'm a fictive in a system 38)!
+  <i> <b> FEFERI: Do something adorable. </b> </i>
 </p>
+
+i will make websites later...
